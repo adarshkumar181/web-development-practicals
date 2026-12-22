@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Registration</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:24px;font-family:Verdana,sans-serif;background:#eef3f8;color:#14213d;line-height:1.6}
+form{max-width:420px}
+input,select{width:100%;padding:8px;margin-bottom:12px}
+input[type=checkbox]{width:auto}
+button{padding:8px 20px}
+</style>
+</head>
+<body>
+<h1>TechFest Registration</h1>
+<p>Our annual college fest with coding, design and quiz events. Fill in the form to take part.</p>
+<form action="#" method="get">
+  <label for="name">Participant name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+  <label for="phone">Phone number (10 digits)</label>
+  <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+  <label for="dob">Date of birth</label>
+  <input type="date" id="dob" name="dob" required>
+  <label for="category">Event category</label>
+  <select id="category" name="category" required>
+    <option value="">Select one</option>
+    <option>Coding</option>
+    <option>Web Design</option>
+    <option>Quiz</option>
+  </select>
+  <label><input type="checkbox" name="terms" required> I accept the event terms and conditions</label><br>
+  <button type="submit">Submit</button>
+  <button type="reset">Reset</button>
+</form>
+</body>
+</html>

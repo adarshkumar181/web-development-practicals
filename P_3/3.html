@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .student-card {
+            width: 350px;
+            max-width: 100%;
+            background-color: white;
+            border: 2px solid #2563eb;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: 0.3s ease;
+        }
+
+        .student-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .student-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #2563eb;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #1e40af;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        .course {
+            color: #555;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .details {
+            text-align: left;
+            background-color: #eff6ff;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .details p {
+            margin: 10px 0;
+            color: #333;
+            font-size: 15px;
+        }
+
+        .details strong {
+            color: #1e40af;
+        }
+
+        .student-card:hover h2 {
+            color: #7c3aed;
+        }
+
+        @media screen and (max-width: 480px) {
+            .student-card {
+                width: 100%;
+                padding: 20px;
+                margin: 10px;
+            }
+
+            h2 {
+                font-size: 21px;
+            }
+
+            .student-card img {
+                width: 100px;
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="student-card">
+
+        <img src="photo.jpg"
+             alt="Student Photograph">
+
+        <h2>Adarsh Gupta</h2>
+
+        <p class="course">B.Tech - Computer Science</p>
+
+        <div class="details">
+            <p><strong>Roll No:</strong> 00665</p>
+            <p><strong>Course:</strong> B.Tech</p>
+            <p><strong>Semester:</strong> First</p>
+            <p><strong>Department:</strong> CSE</p>
+            <p><strong>Email:</strong> adarsh@gmail.com</p>
+            <p><strong>College:</strong> Engineering College</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
